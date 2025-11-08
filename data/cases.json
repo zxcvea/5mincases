@@ -1,0 +1,154 @@
+{
+  "Cases": [
+    {
+      "Difficulty": "veteran",
+      "Title": "The Double Pile",
+      "Overview": "There we go, I've gathered all the clues into two big piles by the fireplace. |Is...that better?",
+      "Instruction": "Mix the clues into two single piles. Choose a pile and take the top clue when you earn one. |<i>(You can't pick which color clue you get when you solve a scene.)</i>",
+      "Task": "Catch two culprits.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "default"
+    },
+    {
+      "Difficulty": "veteran",
+      "Title": "The Cat in the Crowd",
+      "Overview": "Our cameras caught Colton stealing the MacGuffin but he has run off into the crowd. |Find him before he can escape.",
+      "Instruction": "Do not select a random culprit and mix the culprit tiles. Whenever you solve a scene, flip over two culprit tiles. |<i>(Repeat until you catch Colton.)</i>",
+      "Task": "Find and catch Colton.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "default"
+    },
+    {
+      "Difficulty": "veteran",
+      "Title": "Not Catching a Cold",
+      "Overview": "I'm afraid some guests have left their umbrellas. |Find the guests which whom they belong to, otherwise they might get a nasty cold from the rain!",
+      "Instruction": "Do not select a random culprit and mix the culprit tiles. Start with the umbrella and fan clues. Whenever you solve a scene, pick two culprit tiles. |<i>(Repeat until you find the culprits that match both clues.)</i>",
+      "Task": "Find two matches.",
+      "TimeLimit": 5,
+      "TextSize": "small",
+      "CardBackground": "default"
+    },
+    {
+      "Difficulty": "veteran",
+      "Title": "The Misplaced MacGuffin",
+      "Overview": "Our curator has forgotten where he placed the MacGuffin. |He seems to only recall that it was in a room filled with these symbols. |Help him find where |he misplaced it!",
+      "Instruction": "Find a scene that contains all of these symbols |{symbols%} |<i>(You do not have to solve each scene)</i>",
+      "Task": "You do not need to choose or catch a random culprit.",
+      "TimeLimit": 3,
+      "TextSize": "default",
+      "CardBackground": "default",
+      "Symbols": [ 
+        "{A4}{B4}{C4}", 
+        "{B4}{D4}{E3}", 
+        "{B3}{D3}{E3}", 
+        "{B3}{D5}{E3}", 
+        "{A3}{C4}{E4}", 
+        "{B3}{D5}{E4}", 
+        "{C4}{D4}{E1}",
+        "{B2}{C4}{D4}{E1}", 
+        "{C1}{D1}{E2}", 
+        "{B4}{C4}{D4}", 
+        "{C4}{D4}{E4}", 
+        "{A4}{C4}{D4}", 
+        "{B4}{D4}{E4}" 
+      ]
+    },
+    {
+      "Difficulty": "veteran",
+      "Title": "The Lost Jewelry",
+      "Overview": "We caught the thief red handed, carrying a sack of valuable jewelry. |Now we have to find whom each item belongs to!",
+      "Instruction": "Start with the necklace clue and mix the culprit tiles. Whenever you solve a scene, pick two culprit tiles and check if they match with the necklace clue. ",
+      "Task": "Find five matches.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "default"
+    },
+    {
+      "Difficulty": "veteran",
+      "Title": "The Ocean's Four",
+      "Overview": "There's something fishy about these suspects. I'm certain one of them is lying. |But...which one?",
+      "Instruction": "Start with {culprit1}, {culprit2}, {culprit3} and {culprit4} culprit tiles and remove the {clue1}, {clue2} and all purple clue tiles.",
+      "Task": "Catch one culprit by matching the suspect to a green, a red, and a blue clue tiles.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "security",
+      "Culprits": [ "Frank", "Shelley", "Isaac", "Ruby" ],
+      "Clues": [["Scarf", "Pocket watch"], ["Necklace", "Pocket watch"], ["Necklace", "Newspaper"], ["Scarf", "Newspaper"]]
+    },
+    {
+      "Difficulty": "detective",
+      "Title": "Crowd Confusion",
+      "Overview": "I spotted {culprit1} and {culprit2} run off into the crowd with the MacGuffin! |Catch them before they can escape.",
+      "Instruction": "Mix the culprit tiles. Whenever you solve a scene, flip over two culprit tiles. |<i>(Repeat until you catch both culprits.)</i>",
+      "Task": "Find and catch {culprit1} and {culprit2}.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "default",
+      "Culprits": "random"
+    },
+    {
+      "Difficulty": "detective",
+      "Title": "The Triple Pile",
+      "Overview": "There we go, I've gathered all the clues into three big piles by the fireplace. |Is...this any better?",
+      "Instruction": "Mix the clues into three single piles. Choose a pile and take the top clue when you earn one. |<i>(You can't pick which color clue you get when you solve a scene.)</i>",
+      "Task": "Catch three culprits.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "default"
+    },
+    {
+      "Difficulty": "detective",
+      "Title": "The Missing Walrus",
+      "Overview": "Someone has kidnapped the director! |Help us find whoever did it!",
+      "Instruction": "Mix the culprit tiles. Whenever you solve a scene, flip over two culprit tiles. |<i>(Repeat until you catch both culprits.)</i>",
+      "Task": "Find and catch {culprit1} and {culprit2}.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "security",
+      "Culprits": "random"
+    },
+    {
+      "Difficulty": "detective",
+      "Title": "The Callous Calling Card",
+      "Overview": "The thief left their calling card at the scene of the crime. |Catch them before they can escape.",
+      "Instruction": "Collect a clue only if the solved scene contains any one of |{symbols%} |<i>(Do not collect a clue if the scene does not contain any of these symbols.)</i>",
+      "Task": "Catch one culprit.",
+      "TimeLimit": 5,
+      "TextSize": "default",
+      "CardBackground": "default",
+      "Symbols": [
+        "{A4} or {C3} or {E1}", 
+        "{B2} or {C5} or {E5}", 
+        "{A2} or {B2} or {E4}",
+        "{C4} or {C5} or {E1}"
+      ]
+    },
+    {
+      "Difficulty": "master",
+      "Title": "The Doomsday Calendar",
+      "Overview": "Doomsday is upon us! The Apocalypse can be averted if we bring the idol to the room with these symbols. Quickly... we must act at once!",
+      "Instruction": "Find a scene that matches these symbols |{symbols%} |<i>(You must solve each scene)</i>",
+      "Task": "You do not need to choose or catch a random culprit.",
+      "TimeLimit": 7,
+      "TextSize": "default",
+      "CardBackground": "default",
+      "Symbols": [ 
+        "{A4}{B4}{C4}", 
+        "{B4}{D4}{E3}", 
+        "{B3}{D3}{E3}", 
+        "{B3}{D5}{E3}", 
+        "{A3}{C4}{E4}", 
+        "{B3}{D5}{E4}", 
+        "{C4}{D4}{E1}",
+        "{B2}{C4}{D4}{E1}", 
+        "{C1}{D1}{E2}", 
+        "{B4}{C4}{D4}", 
+        "{C4}{D4}{E4}", 
+        "{A4}{C4}{D4}", 
+        "{B4}{D4}{E4}" 
+      ]
+    }
+  ]
+}
